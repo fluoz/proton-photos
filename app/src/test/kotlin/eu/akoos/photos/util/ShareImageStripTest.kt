@@ -37,6 +37,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowBitmapFactory
 import java.io.File
 
 /** The share strip of every image format, on files built in the test. */
@@ -341,14 +342,16 @@ class ShareImageStripTest {
 
     @Test
     fun `a share of a file whose metadata cannot be removed fails instead of sending the original`() {
+        // As on a phone: Robolectric otherwise "decodes" any bytes into a blank picture, which then shares cleanly.
+        ShadowBitmapFactory.setAllowInvalidImageData(false)
         val uri = source(byteArrayOf(0, 1, 2, 3), "broken.heic")
 
         val result = kotlinx.coroutines.runBlocking {
             runCatching { stripForShareOrOriginal(context, Uri.parse(uri), "image/heic", "IMG.HEIC", gpsOnly) }
         }
 
-        assertTrue(result.exceptionOrNull() is ShareStripBlockedException)
-        assertTrue(result.exceptionOrNull()?.cause is ShareStripBlockedException)
+        assertTrue("expected a blocked share, got $result", result.exceptionOrNull() is ShareStripBlockedException)
+        assertTrue("cause: ${result.exceptionOrNull()?.cause}", result.exceptionOrNull()?.cause is ShareStripBlockedException)
         strippedShareDir(context).deleteRecursively()
     }
 

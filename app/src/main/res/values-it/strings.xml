@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- machine-translated -->
 <resources>
-    <string name="app_name">Photos for Proton</string>
+    <string name="app_name">Fluoz Photos for Proton</string>
 
     <!-- Procedura guidata iniziale -->
     <string name="onboarding_back">Indietro</string>

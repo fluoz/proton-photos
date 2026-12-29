@@ -23,7 +23,7 @@ By contributing you agree that your contributions are licensed under GPL-3.0.
 - Kotlin, single Gradle module (`app/`)
 - Jetpack Compose for UI
 - AndroidX Media3 (ExoPlayer) for video
-- Namespace and applicationId: `eu.akoos.photos`
+- Namespace: `eu.akoos.photos`; applicationId: `io.github.fluoz.photos`
 - Minimum supported Android: 8.0 (API 26)
 
 ## Getting started

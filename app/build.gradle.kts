@@ -33,8 +33,9 @@ android {
         // applicationId is intentionally OUTSIDE the me.proton.* namespace — this is an
         // unofficial third-party client, not built or endorsed by Proton AG. Using a
         // me.proton.* applicationId would imply association the project doesn't have.
-        // The Kotlin/Java package namespace is eu.akoos.photos to match the applicationId.
-        applicationId = "eu.akoos.photos"
+        // This fork has its own ID so it installs beside the original app; the code keeps the
+        // original eu.akoos.photos namespace.
+        applicationId = "io.github.fluoz.photos"
         minSdk = 26
         targetSdk = 35
         // versionCode bumped per release tag — keep monotonically increasing.

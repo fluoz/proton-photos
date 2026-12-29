@@ -106,7 +106,7 @@ class BaselineProfileGenerator {
     }
 
     private companion object {
-        const val PACKAGE_NAME = "eu.akoos.photos"
+        const val PACKAGE_NAME = "io.github.fluoz.photos"
         const val STARTUP_TIMEOUT_MS = 15_000L
     }
 }

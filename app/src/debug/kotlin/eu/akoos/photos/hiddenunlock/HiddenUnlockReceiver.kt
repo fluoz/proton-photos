@@ -44,7 +44,7 @@ import java.util.WeakHashMap
  * finished as a successful authentication, so the screen's own success callback unlocks it. Stored lock
  * settings are not read or changed.
  *
- * Trigger: adb shell am broadcast -a eu.akoos.photos.DEBUG_UNLOCK_HIDDEN -p eu.akoos.photos
+ * Trigger: adb shell am broadcast -a eu.akoos.photos.DEBUG_UNLOCK_HIDDEN -p io.github.fluoz.photos
  * Result 1 = unlocked, 0 = no Hidden prompt was waiting (retry once the prompt shows).
  */
 class HiddenUnlockReceiver : BroadcastReceiver() {
