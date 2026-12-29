@@ -34,6 +34,7 @@ import eu.akoos.photos.data.preferences.settingsDataStore
 import eu.akoos.photos.domain.repository.UpdateCheckerRepository
 import eu.akoos.photos.domain.repository.UpdateStatus
 import kotlinx.coroutines.flow.first
+import retrofit2.HttpException
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -88,13 +89,21 @@ class UpdateCheckerRepositoryImpl @Inject constructor(
      * of waiting out the throttle after a transient outage.
      */
     private suspend fun performCheck(): UpdateStatus {
-        val release = api.getLatestRelease()
+        // GitHub answers 404 when the repository has no published stable release. That is a valid
+        // "nothing on offer", not an outage: it starts the throttle and clears a stale marker.
+        val release = try {
+            api.getLatestRelease()
+        } catch (e: HttpException) {
+            if (e.code() != HTTP_NOT_FOUND) throw e
+            null
+        }
 
         // Mark the successful fetch immediately — even if we ultimately decide the user
         // is up-to-date, GitHub did return a response so the throttle should kick in.
         context.settingsDataStore.edit { prefs ->
             prefs[SettingsKeys.UPDATE_LAST_CHECK_MS] = System.currentTimeMillis()
         }
+        if (release == null) return upToDate()
 
         // GitHub's own flag wins over tag-suffix parsing — if the maintainer marked a
         // release as a pre-release in the GitHub UI without bothering with a -beta suffix,
@@ -159,6 +168,7 @@ class UpdateCheckerRepositoryImpl @Inject constructor(
 
     private companion object {
         private const val CACHE_TTL_MS = 4L * 60L * 60L * 1000L
+        private const val HTTP_NOT_FOUND = 404
         /** Matches the `base { archivesName }` setting in app/build.gradle.kts. */
         private const val APK_BASE_NAME = "photosforproton"
     }
