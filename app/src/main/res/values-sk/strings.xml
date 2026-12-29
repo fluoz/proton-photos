@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Fluoz Photos for Proton</string>
+    <string name="app_name">Photos</string>
 
     <!-- Onboarding wizard (first-launch, post-sign-in) -->
     <string name="onboarding_back">Späť</string>
@@ -11,7 +11,7 @@
     <string name="onboarding_open_settings">Otvoriť nastavenia</string>
     <string name="onboarding_finish">Otvoriť moju galériu</string>
 
-    <string name="onboarding_welcome_title">Vitajte v Photos for Proton</string>
+    <string name="onboarding_welcome_title">Vitajte v Photos</string>
     <string name="onboarding_welcome_subtitle">Vaše fotky a videá, šifrované od začiatku do konca na Proton Drive. Nastavte si pár predvolieb, aby aplikácia sedela na váš spôsob používania.</string>
 
     <string name="onboarding_backup_title">Vyberte, čo sa má zálohovať</string>
@@ -810,7 +810,7 @@
 
     <!-- About -->
     <string name="about_title">O aplikácii</string>
-    <string name="about_app_title_quoted">Photos for Proton</string>
+    <string name="about_app_title_quoted">Photos</string>
     <string name="about_section_author">Autor</string>
     <string name="about_section_source">Zdrojový kód</string>
     <string name="about_section_built_with">Vytvorené pomocou</string>
@@ -1148,7 +1148,7 @@
     <string name="viewer_pause_slideshow">Pozastaviť prezentáciu</string>
 
     <!-- Widget -->
-    <string name="widget_description">Photos for Proton, zobrazuje vaše fotky na domovskej obrazovke</string>
+    <string name="widget_description">Photos, zobrazuje vaše fotky na domovskej obrazovke</string>
     <string name="widget_setup_title">Widget s fotkami</string>
     <string name="widget_setup_subtitle">Nastavte, ako sa fotky zobrazujú na vašej domovskej obrazovke.</string>
     <string name="widget_section_choose_album">Vybrať album</string>
@@ -1886,7 +1886,7 @@
 
     <!-- Permissions overview screen -->
     <string name="permissions_title">Povolenia</string>
-    <string name="permissions_intro">Spravujte, k čomu má Photos for Proton prístup. Pri každej položke je vysvetlené, prečo sa používa.</string>
+    <string name="permissions_intro">Spravujte, k čomu má Photos prístup. Pri každej položke je vysvetlené, prečo sa používa.</string>
     <string name="permissions_state_granted">Udelené</string>
     <string name="permissions_action_allow">Povoliť</string>
     <string name="permissions_photos_title">Fotky &amp; videá</string>
@@ -2921,7 +2921,7 @@
     <string name="app_icon_disguise_intro">Aplikácia bude vyzerať ako bežná. Zmení sa aj názov na domovskej obrazovke.</string>
     <string name="app_icon_cut_entries">Skryť položky zdieľania a výberu</string>
     <string name="app_icon_cut_entries_desc">Ak zvolíte jednu z troch ikon prestrojenia, vypne sa položka zdieľania Zálohovať na Drive a položka externého výberu fotiek. Pri voľbe akejkoľvek inej ikony sa znova zapnú.</string>
-    <string name="app_icon_disguise_hint">Mení sa len ikona a názov na domovskej obrazovke. Oznámenia, nastavenia Androidu a ponuka Otvoriť v aplikácii stále ukazujú Photos for Proton a zámok aplikácie sa stále opýta ako prvý.</string>
+    <string name="app_icon_disguise_hint">Mení sa len ikona a názov na domovskej obrazovke. Oznámenia, nastavenia Androidu a ponuka Otvoriť v aplikácii stále ukazujú Photos a zámok aplikácie sa stále opýta ako prvý.</string>
     <string name="app_icon_variants_hint">Spúšťač môže zobraziť novú ikonu až o niekoľko sekúnd a možno ju bude treba znova pridať na domovskú obrazovku. Pri tematických ikonách v Androide 13 a novšom vyzerajú všetky farby rovnako.</string>
     <string name="app_icon_default">Predvolená</string>
     <string name="app_icon_black">Čierna</string>

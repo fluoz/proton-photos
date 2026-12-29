@@ -21,7 +21,9 @@
   ~ along with this program. If not, see <https://www.gnu.org/licenses/>.
   -->
 <resources>
-    <!-- Plate colours of the launcher icon variants. The mark's own colour is ic_mark_<key>. Black keeps the Default mark. -->
+    <!-- The default icon's plate: the flat green of the logo picture. -->
+    <color name="ic_launcher_photos_background">#03CA25</color>
+    <!-- Plate colours of the launcher icon variants. The mark's own colour is ic_mark_<key>. Black keeps the original purple mark. -->
     <color name="ic_plate_black">#0D0D0F</color>
     <color name="ic_plate_white">#F5F5F7</color>
     <color name="ic_plate_forest">#3F8C44</color>

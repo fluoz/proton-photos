@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Fluoz Photos for Proton</string>
+    <string name="app_name">Photos</string>
 
     <string name="onboarding_back">Geri</string>
     <string name="onboarding_continue">Devam</string>
@@ -10,7 +10,7 @@
     <string name="onboarding_open_settings">Ayarları aç</string>
     <string name="onboarding_finish">Galerimi aç</string>
 
-    <string name="onboarding_welcome_title">Photos for Proton\'a hoş geldin</string>
+    <string name="onboarding_welcome_title">Photos\'a hoş geldin</string>
     <string name="onboarding_welcome_subtitle">Fotoğrafların ve videoların, Proton Drive\'da uçtan uca şifreli. Uygulamayı kullanım şekline uydurmak için birkaç tercihi ayarla.</string>
 
     <string name="onboarding_backup_title">Neyin yedekleneceğini seç</string>
@@ -41,7 +41,7 @@
     <string name="onboarding_all_files_title">Tüm dosyalara erişim</string>
     <string name="onboarding_all_files_subtitle">Önerilir. Geri getirilen gizli fotoğraflar orijinal klasörlerine döner ve uygulama yerel dosyalarını yerinde güncelleyebilir.</string>
     <string name="permissions_title">İzinler</string>
-    <string name="permissions_intro">Photos for Proton\'un nelere erişebileceğini yönet. Her öğe neden kullanıldığını açıklar.</string>
+    <string name="permissions_intro">Photos\'un nelere erişebileceğini yönet. Her öğe neden kullanıldığını açıklar.</string>
     <string name="permissions_state_granted">İzin verildi</string>
     <string name="permissions_action_allow">İzin ver</string>
     <string name="permissions_photos_title">Fotoğraflar ve videolar</string>
@@ -1189,7 +1189,7 @@
     <string name="language_section">Görüntüleme dili</string>
 
     <string name="about_title">Hakkında</string>
-    <string name="about_app_title_quoted">Photos for Proton</string>
+    <string name="about_app_title_quoted">Photos</string>
     <string name="about_section_author">Geliştirici</string>
     <string name="about_section_source">Kaynak kodu</string>
     <string name="about_section_built_with">Kullanılan teknolojiler</string>
@@ -1616,7 +1616,7 @@
     <string name="viewer_video_hold_speed">%1$s×</string>
     <string name="viewer_pause_slideshow">Slayt gösterisini duraklat</string>
 
-    <string name="widget_description">Photos for Proton, fotoğraflarını ana ekranda gösterir</string>
+    <string name="widget_description">Photos, fotoğraflarını ana ekranda gösterir</string>
     <string name="widget_setup_title">Fotoğraf widget\'ı</string>
     <string name="widget_setup_subtitle">Fotoğrafların ana ekranında nasıl görüntüleneceğini yapılandır.</string>
     <string name="widget_section_choose_album">Albüm seç</string>
@@ -2674,7 +2674,7 @@
     <string name="app_icon_disguise_intro">Sıradan bir uygulama gibi görünür. Ana ekrandaki ad da değişir.</string>
     <string name="app_icon_cut_entries">Paylaşım ve seçici girişlerini gizle</string>
     <string name="app_icon_cut_entries_desc">Üç kılık değiştirme simgesinden birini seçmek, Drive\'a yedekle paylaşım girişini ve harici fotoğraf seçici girişini kapatır. Başka herhangi bir simge seçmek bunları yeniden açar.</string>
-    <string name="app_icon_disguise_hint">Yalnızca ana ekrandaki simge ve ad değişir. Bildirimler, Android ayarları ve Birlikte aç menüsü hâlâ Photos for Proton adını gösterir, uygulama kilidi de hâlâ önce sorar.</string>
+    <string name="app_icon_disguise_hint">Yalnızca ana ekrandaki simge ve ad değişir. Bildirimler, Android ayarları ve Birlikte aç menüsü hâlâ Photos adını gösterir, uygulama kilidi de hâlâ önce sorar.</string>
     <string name="app_icon_variants_hint">Başlatıcının yeni simgeyi göstermesi birkaç saniye sürebilir ve simgeyi ana ekrana yeniden eklemen gerekebilir. Android 13 ve üstünde temalı simgelerde tüm renkler aynı görünür.</string>
     <string name="app_icon_default">Varsayılan</string>
     <string name="app_icon_black">Siyah</string>

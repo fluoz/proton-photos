@@ -74,11 +74,10 @@ fun SignInScreen(
 
         Spacer(Modifier.height(20.dp))
 
-        // The "for Proton" phrasing already signals this is an unofficial client built
-        // against Proton's public Drive API, paired with the "Unofficial third-party app"
-        // line below so a first-time launcher can't mistake it for the official client.
+        // The name alone does not say this is an unofficial client; the "Unofficial third-party app"
+        // line below does, so a first-time launcher can't mistake it for the official one.
         Text(
-            text = "Photos for Proton",
+            text = stringResource(R.string.app_name),
             color = FgPrimary,
             fontSize = 28.sp,
             fontWeight = FontWeight.Bold,

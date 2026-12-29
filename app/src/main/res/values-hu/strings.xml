@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Fluoz Photos for Proton</string>
+    <string name="app_name">Photos</string>
 
     <!-- Onboarding varázsló -->
     <string name="onboarding_back">Vissza</string>
@@ -11,7 +11,7 @@
     <string name="onboarding_open_settings">Beállítások megnyitása</string>
     <string name="onboarding_finish">Galéria megnyitása</string>
 
-    <string name="onboarding_welcome_title">Üdv a Photos for Proton appban</string>
+    <string name="onboarding_welcome_title">Üdv a Photos appban</string>
     <string name="onboarding_welcome_subtitle">Fényképeid és videóid végpontok közötti titkosítással a Proton Drive-on. Állíts be pár dolgot, hogy az app úgy működjön, ahogy szereted.</string>
 
     <string name="onboarding_backup_title">Válaszd ki, mi kerüljön mentésre</string>
@@ -42,7 +42,7 @@
     <string name="onboarding_all_files_title">Hozzáférés minden fájlhoz</string>
     <string name="onboarding_all_files_subtitle">Ajánlott. A visszahozott rejtett fotók az eredeti mappájukba kerülnek, és az app a helyükön frissítheti a helyi fájlokat.</string>
     <string name="permissions_title">Engedélyek</string>
-    <string name="permissions_intro">Itt kezelheted, mihez férhet hozzá a Photos for Proton. Mindegyiknél látod, miért kell.</string>
+    <string name="permissions_intro">Itt kezelheted, mihez férhet hozzá a Photos. Mindegyiknél látod, miért kell.</string>
     <string name="permissions_state_granted">Megadva</string>
     <string name="permissions_action_allow">Engedélyezés</string>
     <string name="permissions_photos_title">Fotók és videók</string>
@@ -638,7 +638,7 @@
 
     <!-- About -->
     <string name="about_title">Névjegy</string>
-    <string name="about_app_title_quoted">Photos for Proton</string>
+    <string name="about_app_title_quoted">Photos</string>
     <string name="about_section_author">Készítő</string>
     <string name="about_section_source">Forráskód</string>
     <string name="about_section_built_with">Felhasznált projektek</string>
@@ -908,7 +908,7 @@
     <string name="viewer_pause_slideshow">Diavetítés szüneteltetése</string>
 
     <!-- Widget -->
-    <string name="widget_description">Photos for Proton, fotóid megjelenítése a kezdőképernyőn</string>
+    <string name="widget_description">Photos, fotóid megjelenítése a kezdőképernyőn</string>
     <string name="widget_setup_title">Fotó widget</string>
     <string name="widget_setup_subtitle">Állítsd be, hogyan jelenjenek meg a fotók a kezdőképernyőn.</string>
     <string name="widget_section_choose_album">Válassz albumot</string>
@@ -2756,7 +2756,7 @@
     <string name="app_icon_disguise_intro">Hétköznapi appnak látszik. A kezdőképernyőn a név is megváltozik.</string>
     <string name="app_icon_cut_entries">Megosztás és választó elrejtése</string>
     <string name="app_icon_cut_entries_desc">Ha a három álcázó ikon valamelyikét választod, kikapcsol a Mentés a Drive-ra megosztási bejegyzés és a külső fotóválasztó bejegyzése. Bármelyik másik ikonnál újra bekapcsolnak.</string>
-    <string name="app_icon_disguise_hint">Csak az ikon és a név változik a kezdőképernyőn. Az értesítések, az Android beállításai és a Megnyitás ezzel menü továbbra is a Photos for Proton nevet mutatják, az alkalmazászár pedig továbbra is előbb kérdez.</string>
+    <string name="app_icon_disguise_hint">Csak az ikon és a név változik a kezdőképernyőn. Az értesítések, az Android beállításai és a Megnyitás ezzel menü továbbra is a Photos nevet mutatják, az alkalmazászár pedig továbbra is előbb kérdez.</string>
     <string name="app_icon_variants_hint">Az indítónak eltelhet néhány másodperc, mire az új ikont mutatja, és lehet, hogy újra fel kell tenned a kezdőképernyőre. Az Android 13-as vagy újabb témázott ikonjainál minden szín egyformán néz ki.</string>
     <string name="app_icon_default">Eredeti</string>
     <string name="app_icon_black">Fekete</string>

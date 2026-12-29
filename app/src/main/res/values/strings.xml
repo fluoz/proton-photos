@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Fluoz Photos for Proton</string>
+    <string name="app_name">Photos</string>
 
     <!-- Onboarding wizard (first-launch, post-sign-in) -->
     <string name="onboarding_back">Back</string>
@@ -11,7 +11,7 @@
     <string name="onboarding_open_settings">Open settings</string>
     <string name="onboarding_finish">Open my gallery</string>
 
-    <string name="onboarding_welcome_title">Welcome to Photos for Proton</string>
+    <string name="onboarding_welcome_title">Welcome to Photos</string>
     <string name="onboarding_welcome_subtitle">Your photos and videos, end-to-end encrypted on Proton Drive. Set up a few preferences so the app fits how you want to use it.</string>
 
     <string name="onboarding_backup_title">Choose what to back up</string>
@@ -42,7 +42,7 @@
     <string name="onboarding_all_files_title">All files access</string>
     <string name="onboarding_all_files_subtitle">Recommended. Restored hidden photos go back to their original folder, and the app can update your local files in place.</string>
     <string name="permissions_title">Permissions</string>
-    <string name="permissions_intro">Manage what Photos for Proton can access. Each item explains why it is used.</string>
+    <string name="permissions_intro">Manage what Photos can access. Each item explains why it is used.</string>
     <string name="permissions_state_granted">Granted</string>
     <string name="permissions_action_allow">Allow</string>
     <string name="permissions_photos_title">Photos &amp; videos</string>
@@ -1244,7 +1244,7 @@
 
     <!-- About -->
     <string name="about_title">About</string>
-    <string name="about_app_title_quoted">Photos for Proton</string>
+    <string name="about_app_title_quoted">Photos</string>
     <string name="about_section_author">Author</string>
     <string name="about_section_source">Source code</string>
     <string name="about_section_built_with">Built with</string>
@@ -1700,7 +1700,7 @@
     <string name="viewer_pause_slideshow">Pause slideshow</string>
 
     <!-- Widget -->
-    <string name="widget_description">Photos for Proton, displays your photos on the home screen</string>
+    <string name="widget_description">Photos, displays your photos on the home screen</string>
     <string name="widget_setup_title">Photo Widget</string>
     <string name="widget_setup_subtitle">Configure how photos are displayed on your home screen.</string>
     <string name="widget_section_choose_album">Choose album</string>
@@ -2794,7 +2794,7 @@
     <string name="app_icon_disguise_intro">Look like an everyday app. The name on the home screen changes too.</string>
     <string name="app_icon_cut_entries">Hide share and picker entries</string>
     <string name="app_icon_cut_entries_desc">Choosing one of the three disguise icons turns off the Back up to Drive share entry and the external photo picker entry. Choosing any other icon turns them back on.</string>
-    <string name="app_icon_disguise_hint">Only the icon and the name on your home screen change. Notifications, Android settings and the Open with menu still show Photos for Proton, and the app lock still asks first.</string>
+    <string name="app_icon_disguise_hint">Only the icon and the name on your home screen change. Notifications, Android settings and the Open with menu still show Photos, and the app lock still asks first.</string>
     <string name="app_icon_variants_hint">Your launcher may take a few seconds to show a new icon, and you may need to add it to the home screen again. With themed icons on Android 13 or newer, every colour looks the same.</string>
     <string name="app_icon_default">Default</string>
     <string name="app_icon_black">Black</string>

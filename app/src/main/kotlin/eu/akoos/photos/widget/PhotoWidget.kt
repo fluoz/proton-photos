@@ -113,7 +113,7 @@ class PhotoWidget : GlanceAppWidget() {
                 } else {
                     // Placeholder when no photo is loaded yet
                     Text(
-                        text  = "Photos for Proton",
+                        text  = "Photos",
                         style = TextStyle(
                             color      = ColorProvider(placeholderColor),
                             fontSize   = 13.sp,
