@@ -6820,7 +6820,7 @@
       </component>
       <component group="eu.akoos.sqlcipher" name="sqlcipher-android" version="4.20.0-openssl-3.5.9">
          <artifact name="sqlcipher-android-4.20.0-openssl-3.5.9.aar">
-            <sha256 value="e546d1afdf8aeea150cb59f0f28f44c79036fd94a19cd75942d4c9c287f0ce64" origin="SHA256SUMS of the release"/>
+            <sha256 value="7c0936554b136d144837b92f93258fedc13eb75ffdf749c5151507badef17d20" origin="SHA256SUMS of the release"/>
          </artifact>
       </component>
       <component group="io.coil-kt" name="coil" version="2.6.0">

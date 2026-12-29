@@ -11,7 +11,7 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         // SQLCipher for Android built against OpenSSL, which uses the CPU's AES instructions, from the GitHub
-        // release of gitakoos/sqlcipher-android-builds. gradle/verification-metadata.xml pins its SHA-256.
+        // release of fluoz/sqlcipher-android-builds. gradle/verification-metadata.xml pins its SHA-256.
         // A copy in third_party/sqlcipher, laid out like the release, is taken first.
         exclusiveContent {
             forRepositories(
@@ -23,7 +23,7 @@ dependencyResolutionManagement {
                 },
                 ivy {
                     name = "sqlcipherRelease"
-                    url = uri("https://github.com/gitakoos/sqlcipher-android-builds/releases/download")
+                    url = uri("https://github.com/fluoz/sqlcipher-android-builds/releases/download")
                     patternLayout { artifact("v[revision]/[artifact]-[revision].[ext]") }
                     metadataSources { artifact() }
                 },
